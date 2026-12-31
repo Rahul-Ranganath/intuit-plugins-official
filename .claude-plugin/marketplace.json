@@ -50,6 +50,16 @@
         "balance sheet",
         "cash flow"
       ]
+    },
+    {
+      "name": "plugin-test",
+      "source": "./plugins/plugin-test",
+      "description": "Test plugin for exercising ai-plugin-wf's onboarding script.",
+      "version": "1.8.9",
+      "tags": [
+        "test",
+        "demo"
+      ]
     }
   ],
   "renames": {
