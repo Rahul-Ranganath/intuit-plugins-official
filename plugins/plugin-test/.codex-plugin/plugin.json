@@ -1,0 +1,24 @@
+{
+  "name": "plugin-test",
+  "version": "1.8.10",
+  "description": "Test plugin for exercising ai-plugin-wf's onboarding script.",
+  "author": {
+    "name": "Intuit Inc."
+  },
+  "license": "MIT",
+  "keywords": [
+    "test",
+    "demo"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Plugin Test",
+    "shortDescription": "Test plugin for ai-plugin-wf",
+    "longDescription": "A minimal AI Plugin used to test onboard-existing-plugin.sh: retrofitting ai-plugin-wf's CI/CD onto an existing repo without touching its content.",
+    "developerName": "Intuit Inc.",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read"
+    ]
+  }
+}
