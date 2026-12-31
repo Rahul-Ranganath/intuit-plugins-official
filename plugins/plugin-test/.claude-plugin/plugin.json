@@ -1,0 +1,13 @@
+{
+  "name": "plugin-test",
+  "version": "1.8.10",
+  "description": "Test plugin for exercising ai-plugin-wf's onboarding script.",
+  "author": {
+    "name": "Intuit Inc."
+  },
+  "skills": "./skills/",
+  "keywords": [
+    "test",
+    "demo"
+  ]
+}
